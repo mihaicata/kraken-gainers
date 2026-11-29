@@ -26068,5 +26068,60 @@
         "last_price": 0.0296
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-11-29T22:33:36.195294+00:00",
+    "gainers": [
+      {
+        "pair": "FIGHTUSD",
+        "pct_change_24h": 304.3333,
+        "last_price": 0.01213
+      },
+      {
+        "pair": "EVAAUSD",
+        "pct_change_24h": 169.2123,
+        "last_price": 7.269
+      },
+      {
+        "pair": "UNFIUSD",
+        "pct_change_24h": 42.5532,
+        "last_price": 0.0134
+      },
+      {
+        "pair": "ICNTUSD",
+        "pct_change_24h": 31.1444,
+        "last_price": 0.3415
+      },
+      {
+        "pair": "ROBOUSD",
+        "pct_change_24h": 29.2994,
+        "last_price": 0.00406
+      },
+      {
+        "pair": "PACTUSD",
+        "pct_change_24h": 24.3687,
+        "last_price": 0.000197
+      },
+      {
+        "pair": "GSTUSD",
+        "pct_change_24h": 22.2222,
+        "last_price": 0.00044
+      },
+      {
+        "pair": "SPACEUSD",
+        "pct_change_24h": 19.147,
+        "last_price": 0.005252
+      },
+      {
+        "pair": "KNTQUSD",
+        "pct_change_24h": 17.577,
+        "last_price": 0.24001
+      },
+      {
+        "pair": "BFIUSD",
+        "pct_change_24h": 14.701,
+        "last_price": 0.03149
+      }
+    ]
   }
 ]
