@@ -25958,5 +25958,60 @@
         "last_price": 0.08903
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-11-29T01:05:14.003884+00:00",
+    "gainers": [
+      {
+        "pair": "POLISUSD",
+        "pct_change_24h": 13.9769,
+        "last_price": 0.00791
+      },
+      {
+        "pair": "PIPEUSD",
+        "pct_change_24h": 13.2308,
+        "last_price": 0.01104
+      },
+      {
+        "pair": "INFIUSD",
+        "pct_change_24h": 12.2324,
+        "last_price": 0.0734
+      },
+      {
+        "pair": "CFGUSD",
+        "pct_change_24h": 12.1368,
+        "last_price": 0.0656
+      },
+      {
+        "pair": "QIUSD",
+        "pct_change_24h": 8.4385,
+        "last_price": 0.001632
+      },
+      {
+        "pair": "ESUSD",
+        "pct_change_24h": 7.4074,
+        "last_price": 0.00029
+      },
+      {
+        "pair": "PEPECOINUSD",
+        "pct_change_24h": 5.3325,
+        "last_price": 0.06716
+      },
+      {
+        "pair": "NESUSD",
+        "pct_change_24h": 5.0826,
+        "last_price": 0.30599
+      },
+      {
+        "pair": "KEEPUSD",
+        "pct_change_24h": 4.6154,
+        "last_price": 0.01904
+      },
+      {
+        "pair": "SCORUSD",
+        "pct_change_24h": 4.0167,
+        "last_price": 0.01243
+      }
+    ]
   }
 ]
