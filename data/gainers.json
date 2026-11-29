@@ -26013,5 +26013,60 @@
         "last_price": 0.01243
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-11-29T13:03:20.862644+00:00",
+    "gainers": [
+      {
+        "pair": "KORUSD",
+        "pct_change_24h": 38.2979,
+        "last_price": 6.5e-05
+      },
+      {
+        "pair": "UNFIUSD",
+        "pct_change_24h": 37.234,
+        "last_price": 0.0129
+      },
+      {
+        "pair": "ODOSUSD",
+        "pct_change_24h": 31.8182,
+        "last_price": 2.9e-05
+      },
+      {
+        "pair": "ICNTUSD",
+        "pct_change_24h": 21.9662,
+        "last_price": 0.3176
+      },
+      {
+        "pair": "FIGHTUSD",
+        "pct_change_24h": 19.0,
+        "last_price": 0.00357
+      },
+      {
+        "pair": "GSTUSD",
+        "pct_change_24h": 13.8889,
+        "last_price": 0.00041
+      },
+      {
+        "pair": "NODEUSD",
+        "pct_change_24h": 12.1827,
+        "last_price": 0.00221
+      },
+      {
+        "pair": "ROBOUSD",
+        "pct_change_24h": 10.5096,
+        "last_price": 0.00347
+      },
+      {
+        "pair": "MELANIAUSD",
+        "pct_change_24h": 10.3604,
+        "last_price": 0.049
+      },
+      {
+        "pair": "GFIUSD",
+        "pct_change_24h": 10.0372,
+        "last_price": 0.0296
+      }
+    ]
   }
 ]
