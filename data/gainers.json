@@ -26233,5 +26233,60 @@
         "last_price": 0.007231
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-12-01T15:02:25.074434+00:00",
+    "gainers": [
+      {
+        "pair": "ODOSUSD",
+        "pct_change_24h": 71.4286,
+        "last_price": 2.4e-05
+      },
+      {
+        "pair": "CLOUDUSD",
+        "pct_change_24h": 38.2743,
+        "last_price": 0.0625
+      },
+      {
+        "pair": "SWEATUSD",
+        "pct_change_24h": 21.7391,
+        "last_price": 5.6e-05
+      },
+      {
+        "pair": "TRUMPUSD",
+        "pct_change_24h": 16.2264,
+        "last_price": 0.8667
+      },
+      {
+        "pair": "XMNUSD",
+        "pct_change_24h": 15.1515,
+        "last_price": 0.00019
+      },
+      {
+        "pair": "BERAUSD",
+        "pct_change_24h": 15.0892,
+        "last_price": 0.0839
+      },
+      {
+        "pair": "HONEYUSD",
+        "pct_change_24h": 14.0741,
+        "last_price": 0.000154
+      },
+      {
+        "pair": "ALCHUSD",
+        "pct_change_24h": 13.8478,
+        "last_price": 0.03157
+      },
+      {
+        "pair": "KNTQUSD",
+        "pct_change_24h": 13.4519,
+        "last_price": 0.28068
+      },
+      {
+        "pair": "MYXUSD",
+        "pct_change_24h": 13.1329,
+        "last_price": 0.0429
+      }
+    ]
   }
 ]
