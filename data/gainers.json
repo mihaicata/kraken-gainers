@@ -26288,5 +26288,60 @@
         "last_price": 0.0429
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-12-02T13:40:07.327586+00:00",
+    "gainers": [
+      {
+        "pair": "MEMEUSD",
+        "pct_change_24h": 167.0462,
+        "last_price": 0.0007739
+      },
+      {
+        "pair": "TCSUSD",
+        "pct_change_24h": 81.1537,
+        "last_price": 0.05998
+      },
+      {
+        "pair": "BODENUSD",
+        "pct_change_24h": 41.4729,
+        "last_price": 0.00146
+      },
+      {
+        "pair": "PWTUSD",
+        "pct_change_24h": 20.7092,
+        "last_price": 0.29581
+      },
+      {
+        "pair": "UNFIUSD",
+        "pct_change_24h": 15.2778,
+        "last_price": 0.0083
+      },
+      {
+        "pair": "ALKIMIUSD",
+        "pct_change_24h": 15.0,
+        "last_price": 0.00023
+      },
+      {
+        "pair": "ZEXUSD",
+        "pct_change_24h": 12.9032,
+        "last_price": 0.0007
+      },
+      {
+        "pair": "SODAUSD",
+        "pct_change_24h": 12.3656,
+        "last_price": 0.00418
+      },
+      {
+        "pair": "ZEUSUSD",
+        "pct_change_24h": 12.3016,
+        "last_price": 0.00566
+      },
+      {
+        "pair": "ANIMEUSD",
+        "pct_change_24h": 12.0192,
+        "last_price": 0.002563
+      }
+    ]
   }
 ]
