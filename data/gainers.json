@@ -26398,5 +26398,60 @@
         "last_price": 0.003287
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-12-04T10:09:11.757580+00:00",
+    "gainers": [
+      {
+        "pair": "TCSUSD",
+        "pct_change_24h": 81.1839,
+        "last_price": 0.05999
+      },
+      {
+        "pair": "BIGTIMEUSD",
+        "pct_change_24h": 40.4561,
+        "last_price": 0.005482
+      },
+      {
+        "pair": "ELIZAOSUSD",
+        "pct_change_24h": 22.0096,
+        "last_price": 0.000255
+      },
+      {
+        "pair": "WFBUSD",
+        "pct_change_24h": 20.4872,
+        "last_price": 1.5679
+      },
+      {
+        "pair": "ZEUSUSD",
+        "pct_change_24h": 17.3913,
+        "last_price": 0.00486
+      },
+      {
+        "pair": "ACTUSD",
+        "pct_change_24h": 16.8346,
+        "last_price": 0.007655
+      },
+      {
+        "pair": "ALCHUSD",
+        "pct_change_24h": 16.7312,
+        "last_price": 0.02714
+      },
+      {
+        "pair": "XDCUSD",
+        "pct_change_24h": 13.4583,
+        "last_price": 0.02723
+      },
+      {
+        "pair": "MIMUSD",
+        "pct_change_24h": 11.3201,
+        "last_price": 0.0003019
+      },
+      {
+        "pair": "ALGOUSD",
+        "pct_change_24h": 7.5237,
+        "last_price": 0.10104
+      }
+    ]
   }
 ]
