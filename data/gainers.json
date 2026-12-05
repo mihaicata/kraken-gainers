@@ -26508,5 +26508,60 @@
         "last_price": 0.000229
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-12-05T06:46:54.454182+00:00",
+    "gainers": [
+      {
+        "pair": "UAIUSD",
+        "pct_change_24h": 51.1676,
+        "last_price": 0.03625
+      },
+      {
+        "pair": "IDOSUSD",
+        "pct_change_24h": 45.0704,
+        "last_price": 0.00309
+      },
+      {
+        "pair": "TAKEUSD",
+        "pct_change_24h": 37.6916,
+        "last_price": 0.05929
+      },
+      {
+        "pair": "ZEREBROUSD",
+        "pct_change_24h": 35.0948,
+        "last_price": 0.02352
+      },
+      {
+        "pair": "UNFIUSD",
+        "pct_change_24h": 32.8125,
+        "last_price": 0.0085
+      },
+      {
+        "pair": "ACTUSD",
+        "pct_change_24h": 27.2932,
+        "last_price": 0.009062
+      },
+      {
+        "pair": "DOVUUSD",
+        "pct_change_24h": 23.1804,
+        "last_price": 0.0004028
+      },
+      {
+        "pair": "STRKUSD",
+        "pct_change_24h": 22.2499,
+        "last_price": 0.03923
+      },
+      {
+        "pair": "EULUSD",
+        "pct_change_24h": 21.9102,
+        "last_price": 0.8118
+      },
+      {
+        "pair": "UMXMUSD",
+        "pct_change_24h": 20.0,
+        "last_price": 0.0006
+      }
+    ]
   }
 ]
