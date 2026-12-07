@@ -26838,5 +26838,60 @@
         "last_price": 0.3802
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-12-07T21:31:53.687721+00:00",
+    "gainers": [
+      {
+        "pair": "RAILSUSD",
+        "pct_change_24h": 403.7529,
+        "last_price": 0.06443
+      },
+      {
+        "pair": "UMXMUSD",
+        "pct_change_24h": 80.0,
+        "last_price": 0.0009
+      },
+      {
+        "pair": "ZETAUSD",
+        "pct_change_24h": 62.2523,
+        "last_price": 0.05403
+      },
+      {
+        "pair": "SYNDUSD",
+        "pct_change_24h": 47.7707,
+        "last_price": 0.00232
+      },
+      {
+        "pair": "EVAAUSD",
+        "pct_change_24h": 41.836,
+        "last_price": 0.4048
+      },
+      {
+        "pair": "AZTECUSD",
+        "pct_change_24h": 34.9424,
+        "last_price": 0.009253
+      },
+      {
+        "pair": "LAPTOPUSD",
+        "pct_change_24h": 32.4756,
+        "last_price": 0.01493
+      },
+      {
+        "pair": "SUNDOGUSD",
+        "pct_change_24h": 31.25,
+        "last_price": 0.00042
+      },
+      {
+        "pair": "BLESSUSD",
+        "pct_change_24h": 28.9059,
+        "last_price": 0.018663
+      },
+      {
+        "pair": "ARCUSD",
+        "pct_change_24h": 25.4682,
+        "last_price": 0.0335
+      }
+    ]
   }
 ]
