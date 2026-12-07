@@ -26783,5 +26783,60 @@
         "last_price": 0.000849
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-12-07T07:03:34.730088+00:00",
+    "gainers": [
+      {
+        "pair": "AZTECUSD",
+        "pct_change_24h": 54.8053,
+        "last_price": 0.010615
+      },
+      {
+        "pair": "AVLUSD",
+        "pct_change_24h": 46.6594,
+        "last_price": 0.0135
+      },
+      {
+        "pair": "UNFIUSD",
+        "pct_change_24h": 39.2857,
+        "last_price": 0.0078
+      },
+      {
+        "pair": "AVAAIUSD",
+        "pct_change_24h": 26.6293,
+        "last_price": 0.008802
+      },
+      {
+        "pair": "GUSD",
+        "pct_change_24h": 24.4073,
+        "last_price": 0.002676
+      },
+      {
+        "pair": "UMXMUSD",
+        "pct_change_24h": 20.0,
+        "last_price": 0.0006
+      },
+      {
+        "pair": "LCXUSD",
+        "pct_change_24h": 17.3547,
+        "last_price": 0.0307
+      },
+      {
+        "pair": "RUJIUSD",
+        "pct_change_24h": 17.037,
+        "last_price": 0.0948
+      },
+      {
+        "pair": "EDUUSD",
+        "pct_change_24h": 16.7243,
+        "last_price": 0.03036
+      },
+      {
+        "pair": "B2USD",
+        "pct_change_24h": 16.0208,
+        "last_price": 0.3802
+      }
+    ]
   }
 ]
