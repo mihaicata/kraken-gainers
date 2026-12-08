@@ -26893,5 +26893,60 @@
         "last_price": 0.0335
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-12-08T10:20:13.395297+00:00",
+    "gainers": [
+      {
+        "pair": "ZETAUSD",
+        "pct_change_24h": 108.9851,
+        "last_price": 0.08978
+      },
+      {
+        "pair": "TAKEUSD",
+        "pct_change_24h": 49.7218,
+        "last_price": 0.05113
+      },
+      {
+        "pair": "SUNDOGUSD",
+        "pct_change_24h": 31.25,
+        "last_price": 0.00042
+      },
+      {
+        "pair": "SHAPEUSD",
+        "pct_change_24h": 28.3133,
+        "last_price": 0.000213
+      },
+      {
+        "pair": "NMRUSD",
+        "pct_change_24h": 25.3681,
+        "last_price": 7.833
+      },
+      {
+        "pair": "ESUSD",
+        "pct_change_24h": 23.0769,
+        "last_price": 0.00016
+      },
+      {
+        "pair": "RIVERUSD",
+        "pct_change_24h": 23.0115,
+        "last_price": 0.6511
+      },
+      {
+        "pair": "XNYUSD",
+        "pct_change_24h": 22.2689,
+        "last_price": 0.004656
+      },
+      {
+        "pair": "UPUSD",
+        "pct_change_24h": 21.0576,
+        "last_price": 0.03846
+      },
+      {
+        "pair": "XTENUSD",
+        "pct_change_24h": 18.6106,
+        "last_price": 0.1383
+      }
+    ]
   }
 ]
