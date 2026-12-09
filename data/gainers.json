@@ -27003,5 +27003,60 @@
         "last_price": 0.002668
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-12-09T10:24:20.196759+00:00",
+    "gainers": [
+      {
+        "pair": "KATUSD",
+        "pct_change_24h": 36.5342,
+        "last_price": 0.003057
+      },
+      {
+        "pair": "ESUSD",
+        "pct_change_24h": 30.0,
+        "last_price": 0.00026
+      },
+      {
+        "pair": "VINEUSD",
+        "pct_change_24h": 25.3846,
+        "last_price": 0.00815
+      },
+      {
+        "pair": "FFUSD",
+        "pct_change_24h": 25.2307,
+        "last_price": 0.06378
+      },
+      {
+        "pair": "WELLUSD",
+        "pct_change_24h": 17.3977,
+        "last_price": 0.001606
+      },
+      {
+        "pair": "FIGHTUSD",
+        "pct_change_24h": 16.7723,
+        "last_price": 0.02764
+      },
+      {
+        "pair": "PONSUSD",
+        "pct_change_24h": 15.6337,
+        "last_price": 0.125
+      },
+      {
+        "pair": "PUFFERUSD",
+        "pct_change_24h": 15.1274,
+        "last_price": 0.016218
+      },
+      {
+        "pair": "TRUSTUSD",
+        "pct_change_24h": 14.9112,
+        "last_price": 0.08084
+      },
+      {
+        "pair": "EATUSD",
+        "pct_change_24h": 14.188,
+        "last_price": 0.001336
+      }
+    ]
   }
 ]
