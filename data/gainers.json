@@ -27113,5 +27113,60 @@
         "last_price": 0.5649
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-12-10T19:21:13.324386+00:00",
+    "gainers": [
+      {
+        "pair": "UMAUSD",
+        "pct_change_24h": 38.3859,
+        "last_price": 0.2675
+      },
+      {
+        "pair": "WOOUSD",
+        "pct_change_24h": 28.1895,
+        "last_price": 0.012419
+      },
+      {
+        "pair": "INITUSD",
+        "pct_change_24h": 26.7631,
+        "last_price": 0.1402
+      },
+      {
+        "pair": "SYNUSD",
+        "pct_change_24h": 18.0277,
+        "last_price": 0.0766
+      },
+      {
+        "pair": "FIGHTUSD",
+        "pct_change_24h": 12.4639,
+        "last_price": 0.03113
+      },
+      {
+        "pair": "RAILSUSD",
+        "pct_change_24h": 11.2943,
+        "last_price": 0.03577
+      },
+      {
+        "pair": "XTENUSD",
+        "pct_change_24h": 10.6769,
+        "last_price": 0.1586
+      },
+      {
+        "pair": "WARUSD",
+        "pct_change_24h": 10.3448,
+        "last_price": 0.00032
+      },
+      {
+        "pair": "GNOTUSD",
+        "pct_change_24h": 8.698,
+        "last_price": 0.04099
+      },
+      {
+        "pair": "XYOUSD",
+        "pct_change_24h": 7.462,
+        "last_price": 0.002189
+      }
+    ]
   }
 ]
