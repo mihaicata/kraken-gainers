@@ -27168,5 +27168,60 @@
         "last_price": 0.002189
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-12-11T10:00:19.102199+00:00",
+    "gainers": [
+      {
+        "pair": "EVAAUSD",
+        "pct_change_24h": 50.7865,
+        "last_price": 0.6327
+      },
+      {
+        "pair": "BABYUSD",
+        "pct_change_24h": 30.2316,
+        "last_price": 0.00613
+      },
+      {
+        "pair": "PORTALUSD",
+        "pct_change_24h": 23.6314,
+        "last_price": 0.02281
+      },
+      {
+        "pair": "PROSUSD",
+        "pct_change_24h": 22.6732,
+        "last_price": 0.7526
+      },
+      {
+        "pair": "BLUAIUSD",
+        "pct_change_24h": 21.1139,
+        "last_price": 0.006654
+      },
+      {
+        "pair": "UMXMUSD",
+        "pct_change_24h": 20.0,
+        "last_price": 0.0006
+      },
+      {
+        "pair": "L3USD",
+        "pct_change_24h": 18.7699,
+        "last_price": 0.00112
+      },
+      {
+        "pair": "CHEEMSUSD",
+        "pct_change_24h": 16.1856,
+        "last_price": 3.18e-07
+      },
+      {
+        "pair": "AVLUSD",
+        "pct_change_24h": 15.5846,
+        "last_price": 0.010539
+      },
+      {
+        "pair": "RIVERUSD",
+        "pct_change_24h": 13.6554,
+        "last_price": 0.7341
+      }
+    ]
   }
 ]
