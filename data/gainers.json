@@ -27223,5 +27223,60 @@
         "last_price": 0.7341
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-12-12T05:27:52.645052+00:00",
+    "gainers": [
+      {
+        "pair": "ZEXUSD",
+        "pct_change_24h": 39.6552,
+        "last_price": 0.00081
+      },
+      {
+        "pair": "PIPEUSD",
+        "pct_change_24h": 34.728,
+        "last_price": 0.00966
+      },
+      {
+        "pair": "DOVUUSD",
+        "pct_change_24h": 27.0674,
+        "last_price": 0.00063
+      },
+      {
+        "pair": "UMXMUSD",
+        "pct_change_24h": 20.0,
+        "last_price": 0.0006
+      },
+      {
+        "pair": "BILLYUSD",
+        "pct_change_24h": 15.5792,
+        "last_price": 0.000868
+      },
+      {
+        "pair": "BODENUSD",
+        "pct_change_24h": 10.1841,
+        "last_price": 0.0010592
+      },
+      {
+        "pair": "PACKUSD",
+        "pct_change_24h": 9.5238,
+        "last_price": 0.003703
+      },
+      {
+        "pair": "SYNDUSD",
+        "pct_change_24h": 8.2524,
+        "last_price": 0.00223
+      },
+      {
+        "pair": "PUPSUSD",
+        "pct_change_24h": 8.139,
+        "last_price": 0.002365
+      },
+      {
+        "pair": "PONSUSD",
+        "pct_change_24h": 8.0335,
+        "last_price": 0.1291
+      }
+    ]
   }
 ]
