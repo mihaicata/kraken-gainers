@@ -27278,5 +27278,60 @@
         "last_price": 0.1291
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-12-12T23:49:41.443580+00:00",
+    "gainers": [
+      {
+        "pair": "TMXUSD",
+        "pct_change_24h": 197.1154,
+        "last_price": 0.00309
+      },
+      {
+        "pair": "BONZOUSD",
+        "pct_change_24h": 81.6143,
+        "last_price": 0.00405
+      },
+      {
+        "pair": "PIPEUSD",
+        "pct_change_24h": 34.728,
+        "last_price": 0.00966
+      },
+      {
+        "pair": "PONSUSD",
+        "pct_change_24h": 24.6025,
+        "last_price": 0.1489
+      },
+      {
+        "pair": "HONEYUSD",
+        "pct_change_24h": 24.3243,
+        "last_price": 4.6e-05
+      },
+      {
+        "pair": "GIGAUSD",
+        "pct_change_24h": 23.4079,
+        "last_price": 0.001434
+      },
+      {
+        "pair": "STRNUSD",
+        "pct_change_24h": 20.3549,
+        "last_price": 0.087096
+      },
+      {
+        "pair": "UMXMUSD",
+        "pct_change_24h": 20.0,
+        "last_price": 0.0006
+      },
+      {
+        "pair": "JOEUSD",
+        "pct_change_24h": 19.0065,
+        "last_price": 0.02204
+      },
+      {
+        "pair": "EVAAUSD",
+        "pct_change_24h": 18.6704,
+        "last_price": 0.7176
+      }
+    ]
   }
 ]
