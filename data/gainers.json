@@ -27333,5 +27333,60 @@
         "last_price": 0.7176
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-12-13T12:24:56.191458+00:00",
+    "gainers": [
+      {
+        "pair": "PIPEUSD",
+        "pct_change_24h": 34.728,
+        "last_price": 0.00966
+      },
+      {
+        "pair": "MOGUSD",
+        "pct_change_24h": 26.6276,
+        "last_price": 5.621e-08
+      },
+      {
+        "pair": "UPUSD",
+        "pct_change_24h": 22.1372,
+        "last_price": 0.04149
+      },
+      {
+        "pair": "MFUSD",
+        "pct_change_24h": 21.9251,
+        "last_price": 0.00228
+      },
+      {
+        "pair": "DEGENUSD",
+        "pct_change_24h": 20.5534,
+        "last_price": 0.00061
+      },
+      {
+        "pair": "BADGERUSD",
+        "pct_change_24h": 19.3445,
+        "last_price": 0.1857
+      },
+      {
+        "pair": "BONZOUSD",
+        "pct_change_24h": 18.9189,
+        "last_price": 0.00484
+      },
+      {
+        "pair": "ICNTUSD",
+        "pct_change_24h": 17.161,
+        "last_price": 0.3318
+      },
+      {
+        "pair": "JOEUSD",
+        "pct_change_24h": 14.1729,
+        "last_price": 0.02457
+      },
+      {
+        "pair": "IPUSD",
+        "pct_change_24h": 13.0792,
+        "last_price": 0.06199
+      }
+    ]
   }
 ]
