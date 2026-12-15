@@ -27443,5 +27443,60 @@
         "last_price": 0.001111
       }
     ]
+  },
+  {
+    "timestamp_utc": "2026-12-15T04:41:33.605588+00:00",
+    "gainers": [
+      {
+        "pair": "NODEUSD",
+        "pct_change_24h": 21.371,
+        "last_price": 0.00301
+      },
+      {
+        "pair": "ESUSD",
+        "pct_change_24h": 20.0,
+        "last_price": 0.00018
+      },
+      {
+        "pair": "FHEUSD",
+        "pct_change_24h": 17.6114,
+        "last_price": 0.02137
+      },
+      {
+        "pair": "MEMEUSD",
+        "pct_change_24h": 17.3095,
+        "last_price": 0.000368
+      },
+      {
+        "pair": "MANTRAUSD",
+        "pct_change_24h": 16.6888,
+        "last_price": 0.001755
+      },
+      {
+        "pair": "CFGUSD",
+        "pct_change_24h": 13.8448,
+        "last_price": 0.05164
+      },
+      {
+        "pair": "CPOOLUSD",
+        "pct_change_24h": 10.014,
+        "last_price": 0.01571
+      },
+      {
+        "pair": "LAPTOPUSD",
+        "pct_change_24h": 9.4897,
+        "last_price": 0.01223
+      },
+      {
+        "pair": "TRACUSD",
+        "pct_change_24h": 8.2591,
+        "last_price": 0.2189
+      },
+      {
+        "pair": "KULAUSD",
+        "pct_change_24h": 7.6923,
+        "last_price": 0.0112
+      }
+    ]
   }
 ]
