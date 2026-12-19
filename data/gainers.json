@@ -1,60 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-08-02T17:03:30.780687+00:00",
-    "gainers": [
-      {
-        "pair": "KINUSD",
-        "pct_change_24h": 71.1172,
-        "last_price": 6.28e-07
-      },
-      {
-        "pair": "BLESSUSD",
-        "pct_change_24h": 57.3659,
-        "last_price": 0.018042
-      },
-      {
-        "pair": "FORTHUSD",
-        "pct_change_24h": 54.9738,
-        "last_price": 0.296
-      },
-      {
-        "pair": "EPTUSD",
-        "pct_change_24h": 51.1111,
-        "last_price": 0.00034
-      },
-      {
-        "pair": "TAKEUSD",
-        "pct_change_24h": 30.0661,
-        "last_price": 0.03543
-      },
-      {
-        "pair": "CAMPUSD",
-        "pct_change_24h": 27.1242,
-        "last_price": 0.000389
-      },
-      {
-        "pair": "PTBUSD",
-        "pct_change_24h": 19.6,
-        "last_price": 0.000897
-      },
-      {
-        "pair": "ICNTUSD",
-        "pct_change_24h": 19.5599,
-        "last_price": 0.1467
-      },
-      {
-        "pair": "KEYUSD",
-        "pct_change_24h": 17.0968,
-        "last_price": 3.63e-05
-      },
-      {
-        "pair": "TRUUSD",
-        "pct_change_24h": 16.8421,
-        "last_price": 0.00111
-      }
-    ]
-  },
-  {
     "timestamp_utc": "2026-08-02T20:59:04.802763+00:00",
     "gainers": [
       {
@@ -27496,6 +27441,61 @@
         "pair": "SN53USD",
         "pct_change_24h": 15.2356,
         "last_price": 4.818
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-12-19T22:51:02.787556+00:00",
+    "gainers": [
+      {
+        "pair": "STGUSD",
+        "pct_change_24h": 711.9469,
+        "last_price": 0.1835
+      },
+      {
+        "pair": "STUSD",
+        "pct_change_24h": 48.86,
+        "last_price": 0.007443
+      },
+      {
+        "pair": "IDOSUSD",
+        "pct_change_24h": 32.3887,
+        "last_price": 0.00327
+      },
+      {
+        "pair": "USELESSUSD",
+        "pct_change_24h": 24.8046,
+        "last_price": 0.11497
+      },
+      {
+        "pair": "GNOUSD",
+        "pct_change_24h": 21.5051,
+        "last_price": 81.7
+      },
+      {
+        "pair": "TRUSTUSD",
+        "pct_change_24h": 21.2513,
+        "last_price": 0.08062
+      },
+      {
+        "pair": "L3USD",
+        "pct_change_24h": 21.1019,
+        "last_price": 0.001165
+      },
+      {
+        "pair": "IAGUSD",
+        "pct_change_24h": 19.6778,
+        "last_price": 0.02749
+      },
+      {
+        "pair": "PROMPTUSD",
+        "pct_change_24h": 19.469,
+        "last_price": 0.00945
+      },
+      {
+        "pair": "SN53USD",
+        "pct_change_24h": 17.8426,
+        "last_price": 4.927
       }
     ]
   }
