@@ -1,60 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-08-03T11:28:25.191965+00:00",
-    "gainers": [
-      {
-        "pair": "AI3USD",
-        "pct_change_24h": 114.8936,
-        "last_price": 0.00303
-      },
-      {
-        "pair": "EPTUSD",
-        "pct_change_24h": 51.1111,
-        "last_price": 0.00034
-      },
-      {
-        "pair": "ALLOUSD",
-        "pct_change_24h": 22.1338,
-        "last_price": 0.3068
-      },
-      {
-        "pair": "BADGERUSD",
-        "pct_change_24h": 14.1038,
-        "last_price": 0.3584
-      },
-      {
-        "pair": "TRUUSD",
-        "pct_change_24h": 13.9785,
-        "last_price": 0.00106
-      },
-      {
-        "pair": "HPOS10IUSD",
-        "pct_change_24h": 12.2271,
-        "last_price": 0.01028
-      },
-      {
-        "pair": "PERPUSD",
-        "pct_change_24h": 11.5183,
-        "last_price": 0.0213
-      },
-      {
-        "pair": "BICOUSD",
-        "pct_change_24h": 11.1596,
-        "last_price": 0.01783
-      },
-      {
-        "pair": "LMWRUSD",
-        "pct_change_24h": 10.6857,
-        "last_price": 0.01243
-      },
-      {
-        "pair": "RBCUSD",
-        "pct_change_24h": 9.9186,
-        "last_price": 0.003646
-      }
-    ]
-  },
-  {
     "timestamp_utc": "2026-08-03T14:46:29.044744+00:00",
     "gainers": [
       {
@@ -27496,6 +27441,61 @@
         "pair": "VVVUSD",
         "pct_change_24h": 10.7052,
         "last_price": 31.634
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-12-20T23:10:47.996443+00:00",
+    "gainers": [
+      {
+        "pair": "HONEYUSD",
+        "pct_change_24h": 70.5882,
+        "last_price": 5.8e-05
+      },
+      {
+        "pair": "UMXMUSD",
+        "pct_change_24h": 66.6667,
+        "last_price": 0.0005
+      },
+      {
+        "pair": "SUPUSD",
+        "pct_change_24h": 65.812,
+        "last_price": 0.000194
+      },
+      {
+        "pair": "LAVAUSD",
+        "pct_change_24h": 30.8982,
+        "last_price": 0.01093
+      },
+      {
+        "pair": "PNUTUSD",
+        "pct_change_24h": 25.0278,
+        "last_price": 0.01124
+      },
+      {
+        "pair": "KORUSD",
+        "pct_change_24h": 21.875,
+        "last_price": 3.9e-05
+      },
+      {
+        "pair": "STRKUSD",
+        "pct_change_24h": 20.571,
+        "last_price": 0.05363
+      },
+      {
+        "pair": "INITUSD",
+        "pct_change_24h": 19.0687,
+        "last_price": 0.3222
+      },
+      {
+        "pair": "XDPUSD",
+        "pct_change_24h": 14.7464,
+        "last_price": 0.011991
+      },
+      {
+        "pair": "USELESSUSD",
+        "pct_change_24h": 14.5819,
+        "last_price": 0.12989
       }
     ]
   }
