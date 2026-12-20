@@ -1,60 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-08-02T20:59:04.802763+00:00",
-    "gainers": [
-      {
-        "pair": "BLESSUSD",
-        "pct_change_24h": 51.5133,
-        "last_price": 0.017371
-      },
-      {
-        "pair": "EPTUSD",
-        "pct_change_24h": 51.1111,
-        "last_price": 0.00034
-      },
-      {
-        "pair": "FORTHUSD",
-        "pct_change_24h": 50.2618,
-        "last_price": 0.287
-      },
-      {
-        "pair": "TAKEUSD",
-        "pct_change_24h": 34.7651,
-        "last_price": 0.03671
-      },
-      {
-        "pair": "TRUUSD",
-        "pct_change_24h": 31.5789,
-        "last_price": 0.00125
-      },
-      {
-        "pair": "KEYUSD",
-        "pct_change_24h": 24.1935,
-        "last_price": 3.85e-05
-      },
-      {
-        "pair": "FHEUSD",
-        "pct_change_24h": 22.1168,
-        "last_price": 0.02446
-      },
-      {
-        "pair": "BABYSHARKUSD",
-        "pct_change_24h": 19.957,
-        "last_price": 0.005584
-      },
-      {
-        "pair": "ANONUSD",
-        "pct_change_24h": 17.8571,
-        "last_price": 0.33
-      },
-      {
-        "pair": "PEPECOINUSD",
-        "pct_change_24h": 16.0336,
-        "last_price": 0.08156
-      }
-    ]
-  },
-  {
     "timestamp_utc": "2026-08-03T03:19:35.323691+00:00",
     "gainers": [
       {
@@ -27496,6 +27441,61 @@
         "pair": "SN53USD",
         "pct_change_24h": 17.8426,
         "last_price": 4.927
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-12-20T04:12:14.286107+00:00",
+    "gainers": [
+      {
+        "pair": "UMXMUSD",
+        "pct_change_24h": 33.3333,
+        "last_price": 0.0004
+      },
+      {
+        "pair": "ESUSD",
+        "pct_change_24h": 20.0,
+        "last_price": 0.00018
+      },
+      {
+        "pair": "PNUTUSD",
+        "pct_change_24h": 15.3504,
+        "last_price": 0.01037
+      },
+      {
+        "pair": "RUJIUSD",
+        "pct_change_24h": 13.5385,
+        "last_price": 0.1107
+      },
+      {
+        "pair": "SN64USD",
+        "pct_change_24h": 12.1611,
+        "last_price": 9.638
+      },
+      {
+        "pair": "WFBUSD",
+        "pct_change_24h": 10.9887,
+        "last_price": 1.3201
+      },
+      {
+        "pair": "WARUSD",
+        "pct_change_24h": 10.0,
+        "last_price": 0.00033
+      },
+      {
+        "pair": "ADXUSD",
+        "pct_change_24h": 7.133,
+        "last_price": 0.03109
+      },
+      {
+        "pair": "FORESTUSD",
+        "pct_change_24h": 5.3506,
+        "last_price": 0.02599
+      },
+      {
+        "pair": "VETUSD",
+        "pct_change_24h": 5.1074,
+        "last_price": 0.004795
       }
     ]
   }
