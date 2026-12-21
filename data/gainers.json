@@ -1,60 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-08-03T17:53:47.322868+00:00",
-    "gainers": [
-      {
-        "pair": "AI3USD",
-        "pct_change_24h": 692.1986,
-        "last_price": 0.01117
-      },
-      {
-        "pair": "EPTUSD",
-        "pct_change_24h": 51.1111,
-        "last_price": 0.00034
-      },
-      {
-        "pair": "ZRCUSD",
-        "pct_change_24h": 29.4471,
-        "last_price": 0.001077
-      },
-      {
-        "pair": "DRIFTUSD",
-        "pct_change_24h": 18.8034,
-        "last_price": 0.0139
-      },
-      {
-        "pair": "KEYUSD",
-        "pct_change_24h": 16.8254,
-        "last_price": 3.68e-05
-      },
-      {
-        "pair": "ROBOUSD",
-        "pct_change_24h": 14.2732,
-        "last_price": 0.01305
-      },
-      {
-        "pair": "AKTUSD",
-        "pct_change_24h": 12.5107,
-        "last_price": 0.5261
-      },
-      {
-        "pair": "BICOUSD",
-        "pct_change_24h": 12.2195,
-        "last_price": 0.018
-      },
-      {
-        "pair": "LMWRUSD",
-        "pct_change_24h": 11.1309,
-        "last_price": 0.01248
-      },
-      {
-        "pair": "MNGOUSD",
-        "pct_change_24h": 10.9516,
-        "last_price": 0.02705
-      }
-    ]
-  },
-  {
     "timestamp_utc": "2026-08-03T21:06:57.540295+00:00",
     "gainers": [
       {
@@ -27496,6 +27441,61 @@
         "pair": "IAGUSD",
         "pct_change_24h": 6.2049,
         "last_price": 0.02944
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-12-21T17:41:25.690244+00:00",
+    "gainers": [
+      {
+        "pair": "STUSD",
+        "pct_change_24h": 57.6705,
+        "last_price": 0.00666
+      },
+      {
+        "pair": "LAVAUSD",
+        "pct_change_24h": 30.8982,
+        "last_price": 0.01093
+      },
+      {
+        "pair": "UMXMUSD",
+        "pct_change_24h": 25.0,
+        "last_price": 0.0005
+      },
+      {
+        "pair": "KATUSD",
+        "pct_change_24h": 24.5755,
+        "last_price": 0.002641
+      },
+      {
+        "pair": "WARUSD",
+        "pct_change_24h": 23.3333,
+        "last_price": 0.00037
+      },
+      {
+        "pair": "FXSUSD",
+        "pct_change_24h": 22.1122,
+        "last_price": 0.37
+      },
+      {
+        "pair": "AIOZUSD",
+        "pct_change_24h": 21.1665,
+        "last_price": 0.06606
+      },
+      {
+        "pair": "GWEIUSD",
+        "pct_change_24h": 19.2032,
+        "last_price": 0.012477
+      },
+      {
+        "pair": "TRUSTUSD",
+        "pct_change_24h": 15.8553,
+        "last_price": 0.09258
+      },
+      {
+        "pair": "GRIFFAINUSD",
+        "pct_change_24h": 14.8109,
+        "last_price": 0.009775
       }
     ]
   }
