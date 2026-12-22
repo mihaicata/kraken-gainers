@@ -1,60 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-08-04T02:48:57.509132+00:00",
-    "gainers": [
-      {
-        "pair": "AMIUSD",
-        "pct_change_24h": 83.5004,
-        "last_price": 0.00238
-      },
-      {
-        "pair": "EPTUSD",
-        "pct_change_24h": 51.1111,
-        "last_price": 0.00034
-      },
-      {
-        "pair": "AI3USD",
-        "pct_change_24h": 43.7126,
-        "last_price": 0.0048
-      },
-      {
-        "pair": "HFTUSD",
-        "pct_change_24h": 25.8271,
-        "last_price": 0.01179
-      },
-      {
-        "pair": "ZEREBROUSD",
-        "pct_change_24h": 14.1209,
-        "last_price": 0.04154
-      },
-      {
-        "pair": "BADGERUSD",
-        "pct_change_24h": 13.9764,
-        "last_price": 0.358
-      },
-      {
-        "pair": "ZRCUSD",
-        "pct_change_24h": 11.9349,
-        "last_price": 0.001238
-      },
-      {
-        "pair": "ORDERUSD",
-        "pct_change_24h": 8.8285,
-        "last_price": 0.03242
-      },
-      {
-        "pair": "BDXNUSD",
-        "pct_change_24h": 7.8947,
-        "last_price": 0.00041
-      },
-      {
-        "pair": "KEYUSD",
-        "pct_change_24h": 7.4205,
-        "last_price": 3.04e-05
-      }
-    ]
-  },
-  {
     "timestamp_utc": "2026-08-04T06:30:20.914774+00:00",
     "gainers": [
       {
@@ -27496,6 +27441,61 @@
         "pair": "INFIUSD",
         "pct_change_24h": 6.0403,
         "last_price": 0.0158
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-12-22T11:08:36.278939+00:00",
+    "gainers": [
+      {
+        "pair": "STGUSD",
+        "pct_change_24h": 129.3431,
+        "last_price": 0.1571
+      },
+      {
+        "pair": "KORUSD",
+        "pct_change_24h": 55.5556,
+        "last_price": 1.4e-05
+      },
+      {
+        "pair": "BMTUSD",
+        "pct_change_24h": 44.9265,
+        "last_price": 0.01971
+      },
+      {
+        "pair": "HONEYUSD",
+        "pct_change_24h": 37.8378,
+        "last_price": 5.1e-05
+      },
+      {
+        "pair": "ALPHAUSD",
+        "pct_change_24h": 29.6482,
+        "last_price": 0.0001806
+      },
+      {
+        "pair": "FOLDUSD",
+        "pct_change_24h": 26.3316,
+        "last_price": 0.02941
+      },
+      {
+        "pair": "C98USD",
+        "pct_change_24h": 21.2181,
+        "last_price": 0.007981
+      },
+      {
+        "pair": "GTCUSD",
+        "pct_change_24h": 14.916,
+        "last_price": 0.1094
+      },
+      {
+        "pair": "PUFFERUSD",
+        "pct_change_24h": 14.523,
+        "last_price": 0.015858
+      },
+      {
+        "pair": "ADXUSD",
+        "pct_change_24h": 11.4435,
+        "last_price": 0.0298
       }
     ]
   }
