@@ -1,60 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-08-04T10:42:36.914224+00:00",
-    "gainers": [
-      {
-        "pair": "AMIUSD",
-        "pct_change_24h": 57.2089,
-        "last_price": 0.002039
-      },
-      {
-        "pair": "DUCKUSD",
-        "pct_change_24h": 34.3284,
-        "last_price": 9e-05
-      },
-      {
-        "pair": "YALAUSD",
-        "pct_change_24h": 13.75,
-        "last_price": 9.1e-05
-      },
-      {
-        "pair": "AIOUSD",
-        "pct_change_24h": 13.3767,
-        "last_price": 0.04009
-      },
-      {
-        "pair": "ZEREBROUSD",
-        "pct_change_24h": 9.8352,
-        "last_price": 0.03998
-      },
-      {
-        "pair": "CHECKUSD",
-        "pct_change_24h": 9.2966,
-        "last_price": 0.020139
-      },
-      {
-        "pair": "CLOUDUSD",
-        "pct_change_24h": 9.0,
-        "last_price": 0.0218
-      },
-      {
-        "pair": "RBCUSD",
-        "pct_change_24h": 8.3204,
-        "last_price": 0.003489
-      },
-      {
-        "pair": "COTIUSD",
-        "pct_change_24h": 7.4014,
-        "last_price": 0.01335
-      },
-      {
-        "pair": "ORDERUSD",
-        "pct_change_24h": 7.2684,
-        "last_price": 0.03173
-      }
-    ]
-  },
-  {
     "timestamp_utc": "2026-08-04T14:23:19.956611+00:00",
     "gainers": [
       {
@@ -27496,6 +27441,61 @@
         "pair": "BMTUSD",
         "pct_change_24h": 15.0,
         "last_price": 0.01564
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-12-23T00:13:55.960694+00:00",
+    "gainers": [
+      {
+        "pair": "ZEXUSD",
+        "pct_change_24h": 80.9524,
+        "last_price": 0.00038
+      },
+      {
+        "pair": "NODEUSD",
+        "pct_change_24h": 57.6923,
+        "last_price": 0.00123
+      },
+      {
+        "pair": "MIMUSD",
+        "pct_change_24h": 20.259,
+        "last_price": 0.00026
+      },
+      {
+        "pair": "SIGMAUSD",
+        "pct_change_24h": 18.0425,
+        "last_price": 0.001001
+      },
+      {
+        "pair": "KORUSD",
+        "pct_change_24h": 16.6667,
+        "last_price": 1.4e-05
+      },
+      {
+        "pair": "ADXUSD",
+        "pct_change_24h": 15.5198,
+        "last_price": 0.03089
+      },
+      {
+        "pair": "TBTCUSD",
+        "pct_change_24h": 13.3654,
+        "last_price": 48733.5
+      },
+      {
+        "pair": "BALUSD",
+        "pct_change_24h": 12.4183,
+        "last_price": 0.1204
+      },
+      {
+        "pair": "PTBUSD",
+        "pct_change_24h": 12.0,
+        "last_price": 2.8e-05
+      },
+      {
+        "pair": "RUJIUSD",
+        "pct_change_24h": 11.9601,
+        "last_price": 0.1011
       }
     ]
   }
