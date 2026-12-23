@@ -1,60 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-08-04T14:23:19.956611+00:00",
-    "gainers": [
-      {
-        "pair": "SLAYUSD",
-        "pct_change_24h": 33.4395,
-        "last_price": 0.001257
-      },
-      {
-        "pair": "DUCKUSD",
-        "pct_change_24h": 32.8358,
-        "last_price": 8.9e-05
-      },
-      {
-        "pair": "QUIDUSD",
-        "pct_change_24h": 30.9693,
-        "last_price": 0.13093
-      },
-      {
-        "pair": "AMIUSD",
-        "pct_change_24h": 24.6723,
-        "last_price": 0.001617
-      },
-      {
-        "pair": "ZEREBROUSD",
-        "pct_change_24h": 15.0275,
-        "last_price": 0.04187
-      },
-      {
-        "pair": "ROLLUSD",
-        "pct_change_24h": 12.3648,
-        "last_price": 0.14958
-      },
-      {
-        "pair": "COTIUSD",
-        "pct_change_24h": 12.2285,
-        "last_price": 0.01395
-      },
-      {
-        "pair": "NOSUSD",
-        "pct_change_24h": 10.7667,
-        "last_price": 0.2716
-      },
-      {
-        "pair": "KP3RUSD",
-        "pct_change_24h": 9.0308,
-        "last_price": 0.99
-      },
-      {
-        "pair": "HONEYUSD",
-        "pct_change_24h": 8.8235,
-        "last_price": 0.00074
-      }
-    ]
-  },
-  {
     "timestamp_utc": "2026-08-04T17:51:28.724470+00:00",
     "gainers": [
       {
@@ -27496,6 +27441,61 @@
         "pair": "RUJIUSD",
         "pct_change_24h": 11.9601,
         "last_price": 0.1011
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-12-23T11:15:22.431863+00:00",
+    "gainers": [
+      {
+        "pair": "SHAPEUSD",
+        "pct_change_24h": 17.4194,
+        "last_price": 0.000182
+      },
+      {
+        "pair": "RAILSUSD",
+        "pct_change_24h": 15.9218,
+        "last_price": 0.06822
+      },
+      {
+        "pair": "PNUTUSD",
+        "pct_change_24h": 12.6829,
+        "last_price": 0.01155
+      },
+      {
+        "pair": "PTBUSD",
+        "pct_change_24h": 12.0,
+        "last_price": 2.8e-05
+      },
+      {
+        "pair": "WLFIUSD",
+        "pct_change_24h": 11.6641,
+        "last_price": 0.00718
+      },
+      {
+        "pair": "SUPUSD",
+        "pct_change_24h": 10.5263,
+        "last_price": 0.000126
+      },
+      {
+        "pair": "VELVETUSD",
+        "pct_change_24h": 9.6118,
+        "last_price": 0.0593
+      },
+      {
+        "pair": "DENTUSD",
+        "pct_change_24h": 8.7838,
+        "last_price": 1.61e-05
+      },
+      {
+        "pair": "KORUSD",
+        "pct_change_24h": 8.3333,
+        "last_price": 1.3e-05
+      },
+      {
+        "pair": "BABYSHARKUSD",
+        "pct_change_24h": 8.2645,
+        "last_price": 0.000131
       }
     ]
   }
