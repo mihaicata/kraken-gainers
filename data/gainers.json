@@ -1,60 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-08-08T05:00:23.807928+00:00",
-    "gainers": [
-      {
-        "pair": "KEYUSD",
-        "pct_change_24h": 28.8288,
-        "last_price": 1.43e-05
-      },
-      {
-        "pair": "ZEXUSD",
-        "pct_change_24h": 18.797,
-        "last_price": 0.00158
-      },
-      {
-        "pair": "GHIBLIUSD",
-        "pct_change_24h": 15.5172,
-        "last_price": 0.000134
-      },
-      {
-        "pair": "WFBUSD",
-        "pct_change_24h": 15.4891,
-        "last_price": 0.425
-      },
-      {
-        "pair": "ARCUSD",
-        "pct_change_24h": 14.2884,
-        "last_price": 0.06159
-      },
-      {
-        "pair": "BICOUSD",
-        "pct_change_24h": 11.0701,
-        "last_price": 0.0602
-      },
-      {
-        "pair": "PIEVERSEUSD",
-        "pct_change_24h": 9.5047,
-        "last_price": 0.8203
-      },
-      {
-        "pair": "CAPUSD",
-        "pct_change_24h": 9.343,
-        "last_price": 0.039428
-      },
-      {
-        "pair": "REUSD",
-        "pct_change_24h": 9.1279,
-        "last_price": 0.42597
-      },
-      {
-        "pair": "CLVUSD",
-        "pct_change_24h": 8.1522,
-        "last_price": 0.00199
-      }
-    ]
-  },
-  {
     "timestamp_utc": "2026-08-08T08:45:45.853285+00:00",
     "gainers": [
       {
@@ -27496,6 +27441,61 @@
         "pair": "PERPUSD",
         "pct_change_24h": 12.381,
         "last_price": 0.0118
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-12-29T22:03:21.849235+00:00",
+    "gainers": [
+      {
+        "pair": "PLAYUSD",
+        "pct_change_24h": 48.7091,
+        "last_price": 0.011174
+      },
+      {
+        "pair": "INFIUSD",
+        "pct_change_24h": 35.4545,
+        "last_price": 0.0149
+      },
+      {
+        "pair": "LITUSD",
+        "pct_change_24h": 32.0628,
+        "last_price": 0.0589
+      },
+      {
+        "pair": "ICNTUSD",
+        "pct_change_24h": 32.0143,
+        "last_price": 0.3703
+      },
+      {
+        "pair": "PNUTUSD",
+        "pct_change_24h": 29.108,
+        "last_price": 0.022
+      },
+      {
+        "pair": "AIOUSD",
+        "pct_change_24h": 28.1638,
+        "last_price": 0.02785
+      },
+      {
+        "pair": "EATUSD",
+        "pct_change_24h": 26.6824,
+        "last_price": 0.001073
+      },
+      {
+        "pair": "DOLOUSD",
+        "pct_change_24h": 21.0714,
+        "last_price": 0.01695
+      },
+      {
+        "pair": "CATUSD",
+        "pct_change_24h": 20.4548,
+        "last_price": 1.2767e-06
+      },
+      {
+        "pair": "FHEUSD",
+        "pct_change_24h": 18.0496,
+        "last_price": 0.02191
       }
     ]
   }
