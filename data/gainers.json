@@ -1,60 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-08-08T08:45:45.853285+00:00",
-    "gainers": [
-      {
-        "pair": "BLUAIUSD",
-        "pct_change_24h": 59.0865,
-        "last_price": 0.019714
-      },
-      {
-        "pair": "ARCUSD",
-        "pct_change_24h": 26.8324,
-        "last_price": 0.06835
-      },
-      {
-        "pair": "GHIBLIUSD",
-        "pct_change_24h": 16.3793,
-        "last_price": 0.000135
-      },
-      {
-        "pair": "WFBUSD",
-        "pct_change_24h": 15.4891,
-        "last_price": 0.425
-      },
-      {
-        "pair": "PIEVERSEUSD",
-        "pct_change_24h": 14.8178,
-        "last_price": 0.8601
-      },
-      {
-        "pair": "AI3USD",
-        "pct_change_24h": 14.433,
-        "last_price": 0.00111
-      },
-      {
-        "pair": "BKSUSD",
-        "pct_change_24h": 12.1891,
-        "last_price": 0.000451
-      },
-      {
-        "pair": "KP3RUSD",
-        "pct_change_24h": 11.4387,
-        "last_price": 0.945
-      },
-      {
-        "pair": "REUSD",
-        "pct_change_24h": 10.6753,
-        "last_price": 0.43201
-      },
-      {
-        "pair": "SYNUSD",
-        "pct_change_24h": 10.316,
-        "last_price": 0.1187
-      }
-    ]
-  },
-  {
     "timestamp_utc": "2026-08-08T12:54:09.662903+00:00",
     "gainers": [
       {
@@ -27496,6 +27441,61 @@
         "pair": "FHEUSD",
         "pct_change_24h": 18.0496,
         "last_price": 0.02191
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-12-30T05:33:49.559351+00:00",
+    "gainers": [
+      {
+        "pair": "GENUSD",
+        "pct_change_24h": 24.2938,
+        "last_price": 0.0374
+      },
+      {
+        "pair": "MYXUSD",
+        "pct_change_24h": 12.9977,
+        "last_price": 0.03008
+      },
+      {
+        "pair": "YBUSD",
+        "pct_change_24h": 12.7181,
+        "last_price": 0.06461
+      },
+      {
+        "pair": "SAGAUSD",
+        "pct_change_24h": 10.1774,
+        "last_price": 0.0118
+      },
+      {
+        "pair": "ROBOUSD",
+        "pct_change_24h": 9.5202,
+        "last_price": 0.002876
+      },
+      {
+        "pair": "STRKUSD",
+        "pct_change_24h": 9.1002,
+        "last_price": 0.06402
+      },
+      {
+        "pair": "SWEATUSD",
+        "pct_change_24h": 9.0909,
+        "last_price": 2.4e-05
+      },
+      {
+        "pair": "METISUSD",
+        "pct_change_24h": 9.0696,
+        "last_price": 1.864
+      },
+      {
+        "pair": "ALPHAUSD",
+        "pct_change_24h": 8.6815,
+        "last_price": 0.0002003
+      },
+      {
+        "pair": "FIGHTUSD",
+        "pct_change_24h": 8.6689,
+        "last_price": 0.02294
       }
     ]
   }
