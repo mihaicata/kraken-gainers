@@ -1,60 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-08-08T20:33:19.922765+00:00",
-    "gainers": [
-      {
-        "pair": "BLUAIUSD",
-        "pct_change_24h": 55.9958,
-        "last_price": 0.019331
-      },
-      {
-        "pair": "MNGOUSD",
-        "pct_change_24h": 41.2794,
-        "last_price": 0.02827
-      },
-      {
-        "pair": "CATUSD",
-        "pct_change_24h": 32.4236,
-        "last_price": 2.1107e-06
-      },
-      {
-        "pair": "COOKIEUSD",
-        "pct_change_24h": 23.3402,
-        "last_price": 0.01189
-      },
-      {
-        "pair": "KEEPUSD",
-        "pct_change_24h": 21.0599,
-        "last_price": 0.01759
-      },
-      {
-        "pair": "L3USD",
-        "pct_change_24h": 21.004,
-        "last_price": 0.004845
-      },
-      {
-        "pair": "SBRUSD",
-        "pct_change_24h": 18.9542,
-        "last_price": 0.000364
-      },
-      {
-        "pair": "KINUSD",
-        "pct_change_24h": 16.6667,
-        "last_price": 4.27e-07
-      },
-      {
-        "pair": "WFBUSD",
-        "pct_change_24h": 15.4891,
-        "last_price": 0.425
-      },
-      {
-        "pair": "DEEPUSD",
-        "pct_change_24h": 15.1574,
-        "last_price": 0.01793
-      }
-    ]
-  },
-  {
     "timestamp_utc": "2026-08-09T01:57:33.073338+00:00",
     "gainers": [
       {
@@ -27496,6 +27441,61 @@
         "pair": "ZAMAUSD",
         "pct_change_24h": 15.6474,
         "last_price": 0.03555
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2026-12-31T05:36:01.977936+00:00",
+    "gainers": [
+      {
+        "pair": "WFBUSD",
+        "pct_change_24h": 110.8235,
+        "last_price": 0.1792
+      },
+      {
+        "pair": "PROVEUSD",
+        "pct_change_24h": 49.1155,
+        "last_price": 0.1433
+      },
+      {
+        "pair": "ESUSD",
+        "pct_change_24h": 44.4444,
+        "last_price": 0.00013
+      },
+      {
+        "pair": "UMXMUSD",
+        "pct_change_24h": 33.3333,
+        "last_price": 0.0004
+      },
+      {
+        "pair": "MIMUSD",
+        "pct_change_24h": 18.138,
+        "last_price": 0.0002449
+      },
+      {
+        "pair": "SAFEUSD",
+        "pct_change_24h": 12.5462,
+        "last_price": 0.06396
+      },
+      {
+        "pair": "SUKUUSD",
+        "pct_change_24h": 11.9349,
+        "last_price": 0.003095
+      },
+      {
+        "pair": "PEPECOINUSD",
+        "pct_change_24h": 11.4654,
+        "last_price": 0.0909
+      },
+      {
+        "pair": "STRKUSD",
+        "pct_change_24h": 10.9254,
+        "last_price": 0.08163
+      },
+      {
+        "pair": "ZAMAUSD",
+        "pct_change_24h": 10.423,
+        "last_price": 0.03994
       }
     ]
   }
