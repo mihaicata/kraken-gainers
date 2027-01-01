@@ -1,60 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-08-09T12:57:02.525490+00:00",
-    "gainers": [
-      {
-        "pair": "BMTUSD",
-        "pct_change_24h": 82.2823,
-        "last_price": 0.02428
-      },
-      {
-        "pair": "BODENUSD",
-        "pct_change_24h": 38.0998,
-        "last_price": 0.001439
-      },
-      {
-        "pair": "XANUSD",
-        "pct_change_24h": 26.0151,
-        "last_price": 0.01831
-      },
-      {
-        "pair": "KEYUSD",
-        "pct_change_24h": 23.8532,
-        "last_price": 1.35e-05
-      },
-      {
-        "pair": "ACUUSD",
-        "pct_change_24h": 15.8343,
-        "last_price": 0.0951
-      },
-      {
-        "pair": "MUBARAKUSD",
-        "pct_change_24h": 15.5205,
-        "last_price": 0.01831
-      },
-      {
-        "pair": "WFBUSD",
-        "pct_change_24h": 15.4891,
-        "last_price": 0.425
-      },
-      {
-        "pair": "ARCUSD",
-        "pct_change_24h": 10.9563,
-        "last_price": 0.07008
-      },
-      {
-        "pair": "PARTIUSD",
-        "pct_change_24h": 10.4802,
-        "last_price": 0.02646
-      },
-      {
-        "pair": "ESPUSD",
-        "pct_change_24h": 10.4413,
-        "last_price": 0.07108
-      }
-    ]
-  },
-  {
     "timestamp_utc": "2026-08-09T16:38:55.179065+00:00",
     "gainers": [
       {
@@ -27496,6 +27441,61 @@
         "pair": "CVCUSD",
         "pct_change_24h": 15.8011,
         "last_price": 0.01048
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2027-01-01T22:00:13.080742+00:00",
+    "gainers": [
+      {
+        "pair": "WFBUSD",
+        "pct_change_24h": 110.8235,
+        "last_price": 0.1792
+      },
+      {
+        "pair": "TXUSD",
+        "pct_change_24h": 96.1224,
+        "last_price": 0.000961
+      },
+      {
+        "pair": "CORNUSD",
+        "pct_change_24h": 60.4278,
+        "last_price": 0.003
+      },
+      {
+        "pair": "USUSD",
+        "pct_change_24h": 40.8549,
+        "last_price": 0.002834
+      },
+      {
+        "pair": "USDSUSD",
+        "pct_change_24h": 34.9499,
+        "last_price": 1.34962
+      },
+      {
+        "pair": "UMXMUSD",
+        "pct_change_24h": 33.3333,
+        "last_price": 0.0004
+      },
+      {
+        "pair": "BICOUSD",
+        "pct_change_24h": 32.3572,
+        "last_price": 0.00904
+      },
+      {
+        "pair": "BILLYUSD",
+        "pct_change_24h": 21.0593,
+        "last_price": 0.00096
+      },
+      {
+        "pair": "VINEUSD",
+        "pct_change_24h": 20.1418,
+        "last_price": 0.00847
+      },
+      {
+        "pair": "POPCATUSD",
+        "pct_change_24h": 19.2901,
+        "last_price": 0.03092
       }
     ]
   }
