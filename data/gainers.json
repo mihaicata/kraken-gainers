@@ -1,60 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-08-09T05:09:05.925123+00:00",
-    "gainers": [
-      {
-        "pair": "KEYUSD",
-        "pct_change_24h": 41.2844,
-        "last_price": 1.54e-05
-      },
-      {
-        "pair": "MNGOUSD",
-        "pct_change_24h": 41.2794,
-        "last_price": 0.02827
-      },
-      {
-        "pair": "SAGAUSD",
-        "pct_change_24h": 32.929,
-        "last_price": 0.02192
-      },
-      {
-        "pair": "BODENUSD",
-        "pct_change_24h": 22.2649,
-        "last_price": 0.001274
-      },
-      {
-        "pair": "BLUAIUSD",
-        "pct_change_24h": 22.1804,
-        "last_price": 0.024645
-      },
-      {
-        "pair": "BKSUSD",
-        "pct_change_24h": 15.7895,
-        "last_price": 0.00044
-      },
-      {
-        "pair": "WFBUSD",
-        "pct_change_24h": 15.4891,
-        "last_price": 0.425
-      },
-      {
-        "pair": "BICOUSD",
-        "pct_change_24h": 15.4605,
-        "last_price": 0.07259
-      },
-      {
-        "pair": "BMTUSD",
-        "pct_change_24h": 13.1381,
-        "last_price": 0.01507
-      },
-      {
-        "pair": "ZEREBROUSD",
-        "pct_change_24h": 11.7647,
-        "last_price": 0.03952
-      }
-    ]
-  },
-  {
     "timestamp_utc": "2026-08-09T08:47:15.140072+00:00",
     "gainers": [
       {
@@ -27496,6 +27441,61 @@
         "pair": "ZAMAUSD",
         "pct_change_24h": 13.1877,
         "last_price": 0.04094
+      }
+    ]
+  },
+  {
+    "timestamp_utc": "2027-01-01T01:16:07.176925+00:00",
+    "gainers": [
+      {
+        "pair": "WFBUSD",
+        "pct_change_24h": 110.8235,
+        "last_price": 0.1792
+      },
+      {
+        "pair": "USDSUSD",
+        "pct_change_24h": 34.9499,
+        "last_price": 1.34962
+      },
+      {
+        "pair": "BABYSHARKUSD",
+        "pct_change_24h": 10.4651,
+        "last_price": 9.5e-05
+      },
+      {
+        "pair": "CHEXUSD",
+        "pct_change_24h": 10.1791,
+        "last_price": 0.006213
+      },
+      {
+        "pair": "KORUSD",
+        "pct_change_24h": 9.0909,
+        "last_price": 1.2e-05
+      },
+      {
+        "pair": "LOFIUSD",
+        "pct_change_24h": 8.4512,
+        "last_price": 0.005749
+      },
+      {
+        "pair": "NEXUSD",
+        "pct_change_24h": 8.2386,
+        "last_price": 4.283e-07
+      },
+      {
+        "pair": "GIGAUSD",
+        "pct_change_24h": 7.6138,
+        "last_price": 0.001371
+      },
+      {
+        "pair": "C98USD",
+        "pct_change_24h": 6.732,
+        "last_price": 0.009798
+      },
+      {
+        "pair": "KMNOUSD",
+        "pct_change_24h": 5.8524,
+        "last_price": 0.0208
       }
     ]
   }
